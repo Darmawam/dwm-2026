@@ -3,5 +3,7 @@ DWM 2026
   - konsisten belajar deep learning
   - mengerti tentang ai
   - gabung komunitas
+  - mengikuti webinar ml dan dl
+  - kolaborasi dengan expert
   
   
